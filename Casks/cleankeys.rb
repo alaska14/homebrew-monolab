@@ -3,7 +3,6 @@ cask "cleankeys" do
   sha256 "6377b95dead3e49585f3c60ec00595c9b9614167f4260bc655298f6b84eab98c"
 
   url "https://github.com/alaska14/cleankeys/releases/download/v#{version}/CleanKeys-#{version}.dmg",
-      verified: "github.com/alaska14/cleankeys/"
   name "CleanKeys"
   desc "Silences the volume, brightness and keyboard-light HUDs"
   homepage "https://alaska14.github.io/monolab/cleankeys.html"
@@ -15,7 +14,7 @@ cask "cleankeys" do
     end
   end
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "CleanKeys.app"
 

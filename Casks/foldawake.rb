@@ -3,7 +3,6 @@ cask "foldawake" do
   sha256 "09fc88891bf8ae5c4b4de3b55e96ef2a847bc6e2bc4539b1ea6c30b0a4f809e0"
 
   url "https://github.com/alaska14/foldawake/releases/download/v#{version}/FoldAwake-#{version}.dmg",
-      verified: "github.com/alaska14/foldawake/"
   name "FoldAwake"
   desc "Clamshell mode without an external display"
   homepage "https://alaska14.github.io/monolab/foldawake.html"
@@ -15,7 +14,7 @@ cask "foldawake" do
     end
   end
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "FoldAwake.app"
 

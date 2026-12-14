@@ -3,7 +3,6 @@ cask "brightkeys" do
   sha256 "3e8b65b752a418eca981a5abb7ec074b1ef39b45e2246bd66a442ea10c8be3b5"
 
   url "https://github.com/alaska14/brightkeys/releases/download/v#{version}/BrightKeys-#{version}.dmg",
-      verified: "github.com/alaska14/brightkeys/"
   name "BrightKeys"
   desc "Restores F5 and F6 keyboard-backlight control"
   homepage "https://alaska14.github.io/monolab/brightkeys.html"
@@ -15,7 +14,7 @@ cask "brightkeys" do
     end
   end
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "BrightKeys.app"
 
